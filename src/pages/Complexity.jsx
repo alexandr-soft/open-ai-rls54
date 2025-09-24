@@ -3,11 +3,15 @@ import MeasureComplexity from "../components/MeasureComplexity";
 
 function Complexity() {
   return (
-    <div className="container mt-5">
-      <div className="row">
-      <h2 className="text-light text-center">Measuring Complexity</h2>
-        <MeasureComplexity />
+    <div className="container">
+      <div className="page-header fade-in">
+        <h1 className="page-title">Code Complexity Analyzer</h1>
+        <p className="page-subtitle">
+          Analyze the complexity of your code and get insights on maintainability,
+          readability, and potential improvements.
+        </p>
       </div>
+      <MeasureComplexity />
     </div>
   );
 }

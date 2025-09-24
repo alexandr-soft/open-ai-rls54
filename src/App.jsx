@@ -14,17 +14,21 @@ import QuesAndAns from "./pages/QuesAndAns";
 function App() {
   return (
     <BrowserRouter>
-      <NavBar />
-      <Routes>
-        <Route path="/" element={<ImageGenerator />} />
-        <Route path="/jsbot" element={<Jsbot />} />
-        <Route path="/sql" element={<Sql />} />
-        <Route path="/complexity" element={<Complexity />} />
-        <Route path="/aichat" element={<AIchat />} />
-        <Route path="/ask" element={<Ask />} />
-        <Route path="/bugfixer" element={<BugFixer />} />
-        <Route path="/ques" element={<QuesAndAns />} />
-      </Routes>
+      <div className="App">
+        <NavBar />
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<ImageGenerator />} />
+            <Route path="/jsbot" element={<Jsbot />} />
+            <Route path="/sql" element={<Sql />} />
+            <Route path="/complexity" element={<Complexity />} />
+            <Route path="/aichat" element={<AIchat />} />
+            <Route path="/ask" element={<Ask />} />
+            <Route path="/bugfixer" element={<BugFixer />} />
+            <Route path="/ques" element={<QuesAndAns />} />
+          </Routes>
+        </main>
+      </div>
     </BrowserRouter>
   );
 }
