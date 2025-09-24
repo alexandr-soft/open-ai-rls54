@@ -257,7 +257,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Documentation**: Check this README for detailed information
 - **Issues**: Report bugs via GitHub Issues
 - **Discussions**: Join our community discussions
-- **Email**: Contact us at support@aistudio.com
 
 ## 🔮 Future Roadmap
 
